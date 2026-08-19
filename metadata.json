@@ -1,0 +1,6 @@
+{
+  "name": "Apex Sports",
+  "description": "2030-generation Garmin-style fitness, outdoor navigation, telemetry and performance platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
